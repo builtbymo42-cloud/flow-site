@@ -1,0 +1,6 @@
+{
+  "name": "FLOW - AI Infrastructure",
+  "description": "Cinematic futuristic landing page with Spline 3D background for a fictional AI infrastructure and cybersecurity company.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
